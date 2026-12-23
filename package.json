@@ -1,0 +1,25 @@
+{
+  "name": "materials-mcp",
+  "version": "0.1.0",
+  "description": "Look up PBR material values and CC0 texture assets over MCP.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "materials-mcp": "src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  }
+}

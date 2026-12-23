@@ -1,0 +1,802 @@
+{
+ "$schema": "../../schemas/components/schemas/Material.json",
+ "header": {
+  "schemaVersion": 2.3,
+  "updated": 202612211720,
+  "license": "CC0 1.0 Universal",
+  "origin": "https://api.physicallybased.info/v2/materials",
+  "deprecated": false
+ },
+ "data": [
+  {
+   "name": "Aluminum",
+   "color": [
+    {
+     "colorSpace": "srgb-linear",
+     "color": [
+      0.916,
+      0.923,
+      0.924
+     ]
+    },
+    {
+     "colorSpace": "acescg",
+     "color": [
+      0.918,
+      0.922,
+      0.923
+     ]
+    }
+   ],
+   "metalness": 1,
+   "specularColor": [
+    {
+     "format": [
+      "Gulbrandsen"
+     ],
+     "color": [
+      {
+       "colorSpace": "srgb-linear",
+       "color": [
+        0.989,
+        0.989,
+        0.972
+       ]
+      },
+      {
+       "colorSpace": "acescg",
+       "color": [
+        0.985,
+        0.989,
+        0.993
+       ]
+      }
+     ]
+    },
+    {
+     "format": [
+      "F82"
+     ],
+     "color": [
+      {
+       "colorSpace": "srgb-linear",
+       "color": [
+        0.91,
+        0.936,
+        0.959
+       ]
+      },
+      {
+       "colorSpace": "acescg",
+       "color": [
+        0.921,
+        0.934,
+        0.955
+       ]
+      }
+     ]
+    }
+   ],
+   "roughness": 0,
+   "complexIor": [
+    {
+     "colorSpace": "srgb-linear",
+     "n": [
+      0.728978,
+      0.588215,
+      0.78354
+     ],
+     "k": [
+      6.45971,
+      5.19646,
+      4.37746
+     ]
+    },
+    {
+     "colorSpace": "acescg",
+     "n": [
+      0.73826,
+      0.58846,
+      0.401312
+     ],
+     "k": [
+      5.76125,
+      5.26448,
+      4.35851
+     ]
+    }
+   ],
+   "density": [
+    2700
+   ],
+   "category": [
+    "Metal"
+   ],
+   "group": "Aluminum",
+   "tags": [
+    "aluminium",
+    "mirror"
+   ],
+   "references": [
+    {
+     "title": "Refractive index database",
+     "author": "Polyanskiy, M. N.",
+     "url": "https://refractiveindex.info/?shelf=main&book=Al&page=Cheng",
+     "accessed": "2025-06-26"
+    },
+    {
+     "title": "OpenPBR: Novel Features and Implementation Details",
+     "author": "Portsmouth, J., Kutz, P., & Hill, S.",
+     "doi": "https://doi.org/10.48550/arXiv.2512.23696",
+     "year": "2025",
+     "url": "https://arxiv.org/pdf/2512.23696#appendix.D",
+     "accessed": "2025-12-30"
+    },
+    {
+     "title": "Aluminium",
+     "author": "Wikipedia contributors",
+     "url": "https://en.wikipedia.org/w/index.php?title=Aluminium&oldid=1271633189",
+     "publisher": "Wikipedia, The Free Encyclopedia",
+     "accessed": "2025-01-25"
+    },
+    {
+     "title": "Density",
+     "author": "Wikipedia contributors",
+     "url": "https://en.wikipedia.org/w/index.php?title=Density&oldid=1271894167",
+     "publisher": "Wikipedia, The Free Encyclopedia",
+     "accessed": "2025-01-25"
+    },
+    {
+     "title": "Mirror",
+     "author": "Wikipedia contributors",
+     "url": "https://en.wikipedia.org/w/index.php?title=Mirror&oldid=1268984936",
+     "publisher": "Wikipedia, The Free Encyclopedia",
+     "accessed": "2025-01-25"
+    }
+   ],
+   "images": [
+    {
+     "300": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/300/aluminum.jpeg",
+     "600": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/600/aluminum.jpeg",
+     "format": "jpeg"
+    },
+    {
+     "300": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/300/aluminum.avif",
+     "600": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/600/aluminum.avif",
+     "format": "avif"
+    }
+   ]
+  },
+  {
+   "name": "Car Paint",
+   "color": [
+    {
+     "colorSpace": "srgb-linear",
+     "color": [
+      0.1,
+      0.1,
+      0.1
+     ]
+    }
+   ],
+   "metalness": 0,
+   "roughness": 0,
+   "ior": 1.5,
+   "coatIor": 1.6,
+   "category": [
+    "Manmade"
+   ],
+   "description": "Modern car paints are nearly always an acrylic polyurethane \"enamel\" with a pigmented basecoat and a clear topcoat. It may be described as \"acrylic\", \"acrylic enamel\", \"urethane\", etc. and the clearcoat in particular may be described as a lacquer. The size of the metal flakes in metallic paints is typically between 100 to 400 microns in diameter. Modern automobile paint is applied in several layers, with a total thickness of around 100 μm (0.1mm).",
+   "tags": [
+    "acrylic",
+    "coat",
+    "lacquer"
+   ],
+   "references": [
+    {
+     "title": "Automotive Paint",
+     "author": "Wikipedia contributors",
+     "url": "https://en.wikipedia.org/w/index.php?title=Automotive_paint&oldid=1270250557",
+     "publisher": "Wikipedia, The Free Encyclopedia",
+     "accessed": "2025-01-26"
+    },
+    {
+     "title": "Acrylic Lacquers",
+     "author": "Wikipedia contributors",
+     "url": "https://en.wikipedia.org/w/index.php?title=Lacquer&oldid=1269195190#Acrylic_lacquers",
+     "publisher": "Wikipedia, The Free Encyclopedia",
+     "accessed": "2025-01-26"
+    },
+    {
+     "title": "BRDF and gloss computation of polyurethane coatings from roughness measurements: Modelling and experimental validation",
+     "author": "Wittmann, B., Montmitonnet, P., Burr, A., Gauthier, C., Agassant, J-F. & Casoli, A.",
+     "url": "https://www.sciencedirect.com/science/article/abs/pii/S0300944021001181?via%3Dihub",
+     "publisher": "Progress in Organic Coatings",
+     "volume": "156",
+     "issue": "0300-9440",
+     "pages": "106247",
+     "year": "2021",
+     "doi": "https://doi.org/10.1016/j.porgcoat.2021.106247"
+    },
+    {
+     "title": "High Refractive Index Aqueous Polyurethane Dispersion Coating Compositions",
+     "author": "Iwazumi, M., Schneider, A.",
+     "url": "https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2011163461",
+     "publisher": "SDC TECHNOLOGIES, INC.",
+     "year": "2011"
+    },
+    {
+     "title": "Metal Flake for Cars: History & 15 Things You Didn't Know",
+     "author": "Cande Shop",
+     "url": "https://thecandeshop.com/metal-flake-for-cars/",
+     "accessed": "2025-01-26"
+    },
+    {
+     "title": "Understanding Modern Automotive Paintwork",
+     "author": "Ultimate Finish The Detailing Company",
+     "url": "https://www.theultimatefinish.co.uk/car-care-blog/featured/paintwork/",
+     "accessed": "2025-01-26"
+    }
+   ],
+   "images": [
+    {
+     "300": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/300/car-paint.jpeg",
+     "600": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/600/car-paint.jpeg",
+     "format": "jpeg"
+    },
+    {
+     "300": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/300/car-paint.avif",
+     "600": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/600/car-paint.avif",
+     "format": "avif"
+    }
+   ]
+  },
+  {
+   "name": "Clay",
+   "color": [
+    {
+     "colorSpace": "srgb-linear",
+     "color": [
+      0.256,
+      0.118,
+      0.091
+     ]
+    }
+   ],
+   "metalness": 0,
+   "roughness": 0.5,
+   "ior": 1.5,
+   "density": [
+    812
+   ],
+   "category": [
+    "Manmade"
+   ],
+   "tags": [
+    "plasticine"
+   ],
+   "references": [
+    {
+     "title": "Spectrophotometer Measurement",
+     "author": "Palmqvist, A.",
+     "url": "https://github.com/AntonPalmqvist/physically-based-api/tree/main/data/materials/clay/",
+     "publisher": "Physically Based Database",
+     "accessed": "2026-08-30"
+    },
+    {
+     "title": "Modelling clay",
+     "author": "Wikipedia contributors",
+     "url": "https://en.wikipedia.org/w/index.php?title=Modelling_clay&oldid=1356260840",
+     "publisher": "Wikipedia, The Free Encyclopedia",
+     "accessed": "2026-08-30"
+    },
+    {
+     "title": "Plasticine",
+     "author": "Wikipedia contributors",
+     "url": "https://en.wikipedia.org/w/index.php?title=Plasticine&oldid=1366389485",
+     "publisher": "Wikipedia, The Free Encyclopedia",
+     "accessed": "2026-08-30"
+    },
+    {
+     "title": "Monster Clay Safety Data Sheet",
+     "url": "https://www.monstermakers.com/content/pdfs/SDS%20MMOBC-%20Monster%20Makers%20Monster%20Clay.pdf",
+     "publisher": "The Monster Makers, Inc.",
+     "accessed": "2026-08-30"
+    }
+   ],
+   "images": [
+    {
+     "300": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/300/clay.jpeg",
+     "600": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/600/clay.jpeg",
+     "format": "jpeg"
+    },
+    {
+     "300": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/300/clay.avif",
+     "600": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/600/clay.avif",
+     "format": "avif"
+    }
+   ]
+  },
+  {
+   "name": "Diamond",
+   "color": [
+    {
+     "colorSpace": "srgb-linear",
+     "color": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "metalness": 0,
+   "roughness": 0,
+   "ior": 2.4168,
+   "transmission": 1,
+   "transmissionDispersion": 55.3,
+   "density": [
+    3500
+   ],
+   "category": [
+    "Crystal"
+   ],
+   "references": [
+    {
+     "title": "Refractive index database",
+     "author": "Polyanskiy, M. N.",
+     "url": "https://refractiveindex.info/?shelf=3d&book=crystals&page=diamond",
+     "accessed": "2025-01-26"
+    },
+    {
+     "title": "Refractive index database",
+     "author": "Polyanskiy, M. N.",
+     "url": "https://refractiveindex.info/?shelf=main&book=C&page=Peter",
+     "accessed": "2025-01-26"
+    },
+    {
+     "title": "Density",
+     "author": "Wikipedia contributors",
+     "url": "https://en.wikipedia.org/w/index.php?title=Density&oldid=1271894167",
+     "publisher": "Wikipedia, The Free Encyclopedia",
+     "accessed": "2025-01-26"
+    }
+   ],
+   "images": [
+    {
+     "300": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/300/diamond.jpeg",
+     "600": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/600/diamond.jpeg",
+     "format": "jpeg"
+    },
+    {
+     "300": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/300/diamond.avif",
+     "600": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/600/diamond.avif",
+     "format": "avif"
+    }
+   ]
+  },
+  {
+   "name": "Glass (Borosilicate)",
+   "color": [
+    {
+     "colorSpace": "srgb-linear",
+     "color": [
+      0.988,
+      0.992,
+      0.985
+     ]
+    }
+   ],
+   "metalness": 0,
+   "roughness": 0,
+   "ior": 1.52,
+   "transmission": 1,
+   "transmissionDepth": 50,
+   "transmissionDispersion": 64,
+   "volumeCoefficients": {
+    "absorption": [
+     {
+      "colorSpace": "srgb-linear",
+      "color": [
+       0.00237,
+       0.0018,
+       0.00301
+      ]
+     },
+     {
+      "colorSpace": "acescg",
+      "color": [
+       0.00221,
+       0.00186,
+       0.00286
+      ]
+     }
+    ],
+    "scattering": [
+     {
+      "colorSpace": "srgb-linear",
+      "color": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "colorSpace": "acescg",
+      "color": [
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "density": [
+    2230
+   ],
+   "acousticAbsorption": [
+    0.04,
+    0.04,
+    0.03,
+    0.03,
+    0.02,
+    0.02
+   ],
+   "description": "Borosilicate glass has numerous advantages over regular soda-lime glass, including having a higher clarity (transparency). Borosilicate is generally slightly more expensive than soda-lime glass.",
+   "category": [
+    "Crystal"
+   ],
+   "group": "Glass",
+   "references": [
+    {
+     "title": "Refractive index database",
+     "author": "Polyanskiy, M. N.",
+     "url": "https://refractiveindex.info/?shelf=3d&book=glass&page=BK7",
+     "accessed": "2026-03-30"
+    },
+    {
+     "title": "Crown glass (optics)",
+     "author": "Wikipedia contributors",
+     "url": "https://en.wikipedia.org/w/index.php?title=Crown_glass_(optics)&oldid=1300145385",
+     "publisher": "Wikipedia, The Free Encyclopedia",
+     "accessed": "2026-03-30"
+    },
+    {
+     "title": "Borosilicate glass",
+     "author": "Wikipedia contributors",
+     "url": "https://en.wikipedia.org/w/index.php?title=Borosilicate_glass&oldid=1340784510",
+     "publisher": "Wikipedia, The Free Encyclopedia",
+     "accessed": "2026-03-30"
+    },
+    {
+     "title": "Density",
+     "author": "Wikipedia contributors",
+     "url": "https://en.wikipedia.org/w/index.php?title=Density&oldid=1271894167",
+     "publisher": "Wikipedia, The Free Encyclopedia",
+     "accessed": "2025-01-26"
+    },
+    {
+     "title": "Absorption coefficients of common building materials and finishes",
+     "author": "JCW Acoustic Supplies",
+     "url": "https://web.archive.org/web/20260510175255/https://www.acoustic-supplies.com/absorption-coefficient-chart/",
+     "accessed": "2025-01-26"
+    },
+    {
+     "title": "Absorption Coefficients",
+     "author": "Acoustic Materials & Technologies Ltd.",
+     "url": "https://www.acoustic.ua/st/web_absorption_data_eng.pdf",
+     "accessed": "2025-01-26"
+    }
+   ],
+   "images": [
+    {
+     "300": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/300/glass-borosilicate.jpeg",
+     "600": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/600/glass-borosilicate.jpeg",
+     "format": "jpeg"
+    },
+    {
+     "300": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/300/glass-borosilicate.avif",
+     "600": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/600/glass-borosilicate.avif",
+     "format": "avif"
+    }
+   ],
+   "tags": [
+    "crown",
+    "bk7"
+   ]
+  },
+  {
+   "name": "Gold",
+   "color": [
+    {
+     "colorSpace": "srgb-linear",
+     "color": [
+      1.059,
+      0.773,
+      0.307
+     ]
+    },
+    {
+     "colorSpace": "acescg",
+     "color": [
+      0.929,
+      0.788,
+      0.374
+     ]
+    }
+   ],
+   "metalness": 1,
+   "specularColor": [
+    {
+     "format": [
+      "Gulbrandsen"
+     ],
+     "color": [
+      {
+       "colorSpace": "srgb-linear",
+       "color": [
+        1.001,
+        0.985,
+        0.523
+       ]
+      },
+      {
+       "colorSpace": "acescg",
+       "color": [
+        0.997,
+        0.987,
+        0.757
+       ]
+      }
+     ]
+    },
+    {
+     "format": [
+      "F82"
+     ],
+     "color": [
+      {
+       "colorSpace": "srgb-linear",
+       "color": [
+        0.971,
+        1.018,
+        0.994
+       ]
+      },
+      {
+       "colorSpace": "acescg",
+       "color": [
+        0.987,
+        1.013,
+        0.997
+       ]
+      }
+     ]
+    }
+   ],
+   "roughness": 0,
+   "complexIor": [
+    {
+     "colorSpace": "srgb-linear",
+     "n": [
+      0,
+      0.351563,
+      1.85894
+     ],
+     "k": [
+      6.59401,
+      2.08143,
+      1.49631
+     ]
+    },
+    {
+     "colorSpace": "acescg",
+     "n": [
+      0.190506,
+      0.330771,
+      1.35292
+     ],
+     "k": [
+      3.04413,
+      2.11776,
+      1.76193
+     ]
+    }
+   ],
+   "density": [
+    19320
+   ],
+   "category": [
+    "Metal"
+   ],
+   "references": [
+    {
+     "title": "Refractive index database",
+     "author": "Polyanskiy, M. N.",
+     "url": "https://refractiveindex.info/?shelf=main&book=Au&page=Babar",
+     "accessed": "2025-06-26"
+    },
+    {
+     "title": "OpenPBR: Novel Features and Implementation Details",
+     "author": "Portsmouth, J., Kutz, P., & Hill, S.",
+     "doi": "https://doi.org/10.48550/arXiv.2512.23696",
+     "year": "2025",
+     "url": "https://arxiv.org/pdf/2512.23696#appendix.D",
+     "accessed": "2025-12-30"
+    },
+    {
+     "title": "Density",
+     "author": "Wikipedia contributors",
+     "url": "https://en.wikipedia.org/w/index.php?title=Density&oldid=1271894167",
+     "publisher": "Wikipedia, The Free Encyclopedia",
+     "accessed": "2025-01-26"
+    }
+   ],
+   "images": [
+    {
+     "300": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/300/gold.jpeg",
+     "600": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/600/gold.jpeg",
+     "format": "jpeg"
+    },
+    {
+     "300": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/300/gold.avif",
+     "600": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/600/gold.avif",
+     "format": "avif"
+    }
+   ]
+  },
+  {
+   "name": "Skin I",
+   "color": [
+    {
+     "colorSpace": "srgb-linear",
+     "color": [
+      0.847,
+      0.638,
+      0.552
+     ]
+    }
+   ],
+   "metalness": 0,
+   "roughness": 0.5,
+   "ior": 1.4,
+   "subsurfaceRadius": [
+    0.482,
+    0.169,
+    0.109
+   ],
+   "density": [
+    1020
+   ],
+   "category": [
+    "Human"
+   ],
+   "group": "Skin",
+   "tags": [
+    "epidermis",
+    "sss"
+   ],
+   "references": [
+    {
+     "title": "A Practical Model for Subsurface Light Transport",
+     "author": "Jensen, H. W., Marschner, S. R., Levoy, M. & Hanrahan, P.",
+     "url": "https://dl.acm.org/doi/10.1145/383259.383319",
+     "publisher": "Proceedings of the 28th Annual Conference on Computer Graphics and Interactive Techniques",
+     "pages": "515",
+     "year": "2001",
+     "doi": "https://doi.org/10.1145/383259.383319"
+    },
+    {
+     "title": "A Spectral BSSRDF for Shading Human Skin",
+     "author": "Donner, C., & Jensen, H. W.",
+     "url": "http://graphics.ucsd.edu/~henrik/papers/skin_bssrdf/skin_bssrdf.pdf",
+     "publisher": "EGSR '06: Proceedings of the 17th Eurographics conference on Rendering Techniques",
+     "pages": "409--417",
+     "year": "2006"
+    },
+    {
+     "title": "Optical Properties of Human Skin",
+     "author": "Lister, T., Wright, P. A., & Chappell, P. H.",
+     "url": "https://www.spiedigitallibrary.org/journals/journal-of-biomedical-optics/volume-17/issue-9/090901/Optical-properties-of-human-skin/10.1117/1.JBO.17.9.090901.full",
+     "publisher": "Journal of Biomedical Optics",
+     "volume": "17",
+     "issue": "9",
+     "pages": "090901",
+     "year": "2012",
+     "doi": "https://doi.org/10.1117/1.JBO.17.9.090901"
+    },
+    {
+     "title": "Biomechanical Properties of In Vivo Human Skin From Dynamic Optical Coherence Elastography",
+     "author": "Liang, X., & Boppart, S. A.",
+     "url": "https://ieeexplore.ieee.org/document/5282637",
+     "publisher": "IEEE Transactions on Biomedical Engineering",
+     "volume": "57",
+     "issue": "4",
+     "pages": "953--959",
+     "year": "2010",
+     "doi": "https://doi.org/10.1109/TBME.2009.2033464"
+    },
+    {
+     "title": "Next Generation Character Rendering",
+     "author": "Jimenez, J.",
+     "url": "https://www.iryoku.com/downloads/Next-Generation-Character-Rendering-v6.pptx",
+     "accessed": "2025-01-26"
+    }
+   ],
+   "images": [
+    {
+     "300": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/300/skin-i.jpeg",
+     "600": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/600/skin-i.jpeg",
+     "format": "jpeg"
+    },
+    {
+     "300": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/300/skin-i.avif",
+     "600": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/600/skin-i.avif",
+     "format": "avif"
+    }
+   ]
+  },
+  {
+   "name": "Soap Bubble",
+   "color": [
+    {
+     "colorSpace": "srgb-linear",
+     "color": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "metalness": 0,
+   "roughness": 0,
+   "ior": 1,
+   "transmission": 1,
+   "thinFilmThickness": [
+    10,
+    1000,
+    500
+   ],
+   "thinFilmIor": 1.4,
+   "category": [
+    "Organic"
+   ],
+   "description": "The colors of a soap bubble are the result of an interaction between the light reflected from the front and back surfaces of the soap film, a phenomenon known as thin-film interference. The thickness of a soap bubble can range between 10 nm and 1000 nm. It's thinner at the top due to gravity.",
+   "references": [
+    {
+     "title": "Soap Bubble Wiki - Color and Film Thickness",
+     "author": "Fandom contributors",
+     "publisher": "Fandom",
+     "url": "https://soapbubble.fandom.com/wiki/Color_and_Film_Thickness",
+     "accessed": "2025-02-10"
+    },
+    {
+     "title": "Thin-Film Interference",
+     "author": "Wikipedia contributors",
+     "url": "https://en.wikipedia.org/w/index.php?title=Thin-film_interference&oldid=1241060736#Soap_bubble",
+     "publisher": "Wikipedia, The Free Encyclopedia",
+     "accessed": "2025-02-10"
+    },
+    {
+     "title": "OpenPBR: Novel Features and Implementation Details",
+     "author": "Portsmouth, J., Kutz, P., & Hill, S.",
+     "doi": "https://doi.org/10.48550/arXiv.2512.23696",
+     "year": "2025",
+     "url": "https://arxiv.org/pdf/2512.23696#appendix.D",
+     "accessed": "2025-12-30"
+    }
+   ],
+   "images": [
+    {
+     "300": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/300/soap-bubble.jpeg",
+     "600": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/600/soap-bubble.jpeg",
+     "format": "jpeg"
+    },
+    {
+     "300": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/300/soap-bubble.avif",
+     "600": "https://raw.githubusercontent.com/AntonPalmqvist/physically-based-api/main/images/renders/cycles/600/soap-bubble.avif",
+     "format": "avif"
+    }
+   ]
+  }
+ ]
+}
